@@ -1,0 +1,18 @@
+[
+  {
+    "id": "rec001",
+    "category": "living_room",
+    "style": "modern",
+    "budget_range": "mid",
+    "products": [
+      {
+        "name": "Sofá Barcelona Moderno",
+        "description": "Sofá de cuero genuino con estructura en acero inoxidable",
+        "price": 899.99,
+        "reason": "Perfecto para salas minimalistas"
+      }
+    ],
+    "color_palette": ["#E1E1E1", "#2C3E50"],
+    "tips": "Usa cojines coloridos para contrastar"
+  }
+]

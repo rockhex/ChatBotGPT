@@ -1,0 +1,22 @@
+[
+  {
+    "id": "001",
+    "fecha": "03/08/2025",
+    "cliente": "Juan Pérez",
+    "email": "juan.perez@email.com",
+    "tipo": "Retraso en entrega",
+    "detalle": "Pedido #45678 con 5 días de retraso.",
+    "estado": "Pendiente",
+    "prioridad": "Alta"
+  },
+  {
+    "id": "002",
+    "fecha": "02/08/2025",
+    "cliente": "María López",
+    "email": "maria.lopez@email.com",
+    "tipo": "Producto defectuoso",
+    "detalle": "Licuadora modelo X200 no enciende.",
+    "estado": "En revisión",
+    "prioridad": "Media"
+  }
+]
